@@ -1,0 +1,30 @@
+# —— 通用忽略项 ——
+.DS_Store
+*.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Node
+node_modules/
+dist/
+build/
+.cache/
+
+# 本地配置 / 密钥（永远不要提交）
+.env
+.env.*
+*.local
+
+# Claude Code 个人配置（团队配置 settings.json 保留，个人覆盖项忽略）
+.claude/settings.local.json
+
+# gstack 工具缓存
+.gstack/
+
+# 项目产物输出目录（按需改成你自己的）
+output/
